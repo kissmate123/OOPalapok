@@ -1,0 +1,7 @@
+C:\Users\KissM\source\repos\oopalapok\oopalapok\bin\Debug\oopalapok.exe.config
+C:\Users\KissM\source\repos\oopalapok\oopalapok\bin\Debug\oopalapok.exe
+C:\Users\KissM\source\repos\oopalapok\oopalapok\bin\Debug\oopalapok.pdb
+C:\Users\KissM\source\repos\oopalapok\oopalapok\obj\Debug\oopalapok.csproj.AssemblyReference.cache
+C:\Users\KissM\source\repos\oopalapok\oopalapok\obj\Debug\oopalapok.csproj.CoreCompileInputs.cache
+C:\Users\KissM\source\repos\oopalapok\oopalapok\obj\Debug\oopalapok.exe
+C:\Users\KissM\source\repos\oopalapok\oopalapok\obj\Debug\oopalapok.pdb

@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "oopalapok", "oopalapok\oopalapok.csproj", "{27BF173F-3BA5-4039-A4DC-15C9638AC585}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6B7684B0-A838-42C9-A756-068562B94541}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27BF173F-3BA5-4039-A4DC-15C9638AC585}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27BF173F-3BA5-4039-A4DC-15C9638AC585}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27BF173F-3BA5-4039-A4DC-15C9638AC585}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27BF173F-3BA5-4039-A4DC-15C9638AC585}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B819CB71-2B7C-468B-BF93-320786E56510}
+	EndGlobalSection
+EndGlobal
